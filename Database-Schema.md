@@ -43,6 +43,7 @@
 | name          	| string(100)  	| foreign key        	|
 | price         	| float  	| not null         	|
 | description        	| text  	| not null         	|
+| type          	| string(100)  	| not null         	|
 | num_bedrooms        	| integer  	| not null         	|
 | num_beds        	| integer  	| not null         	|
 | num_baths        	| integer  	| not null         	|
@@ -80,4 +81,4 @@
 <br>
 
 ## Db Diagram
-![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(1).png?raw=true)
+![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(2).png?raw=true)
