@@ -73,8 +73,8 @@
 | createdAt      	| datetime    	| not null         	|
 | updatedAt      	| datetime    	| not null         	|
 
--spot_id references Spots(id)
--user_id references Users(id)
+- spot_id references Spots(id)
+- user_id references Users(id)
 
 <br>
 <br>
