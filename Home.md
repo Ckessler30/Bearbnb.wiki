@@ -6,7 +6,7 @@ Welcome to the ABNBClone wiki!
 
 ### [User Story](./user-story)
 
-### [Database Schema](./database-schema)
+### [Database Schema](./Database-Schema)
 
 ### [Redux State Shape](./redux-state-shape)
 
