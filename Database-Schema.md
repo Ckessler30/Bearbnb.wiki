@@ -5,6 +5,7 @@
 | name    	        | string(50)  	| not null         	|
 | email          	| string(150) 	| not null, unique 	|
 | bio            	| text  	| not null       	|
+| profile_pic          	| string(255)  	| allow null       	|
 | is_superhost      	| boolean      	| allow null         	|
 | hashed_password 	| string(255) 	| not null         	|
 | createdAt      	| datetime    	| not null         	|
@@ -95,4 +96,4 @@
 <br>
 
 ## Db Diagram
-![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(3).png?raw=true)
+![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(4).png?raw=true)
