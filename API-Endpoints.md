@@ -1,4 +1,4 @@
-# without login
+# without Login
 - route = '/' - splash page.
 - route = '/login' methods=['GET', 'POST'] - logs user in.
 - route = '/signup/' methods=['GET', 'POST'] - creates new users account and logs that user in.
