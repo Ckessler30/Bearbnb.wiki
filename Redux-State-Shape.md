@@ -1,4 +1,5 @@
 state: {
+
     **sessionUser**: { id: 1, name: 'name', email: 'email', bio: 'bio', is_superhost: false },
     
     **locations**: ['New York', 'Virginia', 'Texas'],
