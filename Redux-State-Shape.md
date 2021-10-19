@@ -13,7 +13,10 @@ state: {
     **reviews**: { 1: {user: {name: ''}, review_text: '', date: 'createdAt' }},
    
     **bookings**: { 1: {spotName: '', spotCity: '', spotPic: 'url', spotHost: {userId: 1, name: ''}, spotCheckIn: '', spotCheckOut: '', 
-    numGuests: 3, spotPrice: 100}}
+    numGuests: 3, spotPrice: 100}},
+
+    **currProfile**: { 1: {name: '', joinDate: 'createdAt', bio: '', profilePic: 'url', userId: 1}}
+
     
 
 }
