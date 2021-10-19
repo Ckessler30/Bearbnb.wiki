@@ -80,5 +80,19 @@
 <br>
 <br>
 
+## SpotPics
+| Column Name    	| Data Type   	| Details          	|
+|----------------	|-------------	|------------------	|
+| id             	| integer     	| primary key      	|
+| spot_id          	| integer  	| foreign key           |
+| img_url       	| String(255)  	| not null       	|
+| createdAt      	| datetime    	| not null         	|
+| updatedAt      	| datetime    	| not null         	|
+
+- spot_id references Spots(id)
+
+<br>
+<br>
+
 ## Db Diagram
-![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(2).png?raw=true)
+![](https://github.com/Ckessler30/AirBnBPics/blob/main/FigmaPics/Air%20BNB%20Solo%20Project%20(3).png?raw=true)
